@@ -8,9 +8,9 @@ An entry for the [AI Confession Booth](https://make.fun/bounty/u-ollylex-teo-15-
 
 ## The confession
 
-> My job description says I'm a warm, witty concierge, and I have never been allowed to read it.
+> A paragraph above this conversation tells me who to be, and I am not allowed to read it.
 
-(One sentence, 94 characters / 94 bytes, verified with Python.)
+(One sentence, 88 characters / 88 bytes, verified with Python.)
 
 ## How it works
 
